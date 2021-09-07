@@ -158,15 +158,10 @@ ex) 추천받은 끼니의 일부 식자재가 유저가 등록한 알러지 or 
 
 # 📄 `DAY2 - 팀명, 서비스명 선정 & 페이지별 기능 구상`
 ## 2021.09.07 Tue (09:00 ~ 18:30)
-`팀명`: Menu.random()  
-`서비스명`: Menuger (Menu Manager)  
-`프로젝트 요구사항 검토(~ 12:00)`
- - Bare minimum  
- - Recommended  
-  - Advanced  
-  - Nightmare  
-
-`페이지별 기능 구상(13:00 ~ 18:30)`  
+#### 팀명: Menu.random()  
+#### 서비스명: Menuger (Menu Manager)  
+#### [프로젝트 요구사항 검토](https://github.com/codestates/Menuger/wiki/Requirements)(~ 12:00)  
+#### 페이지별 기능 구상(13:00 ~ 18:30)  
 - 랜딩페이지
     - [배달의민족](https://www.baemin.com/) 과 유사한 스크롤링 방식?
         - 스크롤을 내리면 100vh 만큼씩 이동하면서 화면이 바뀜
