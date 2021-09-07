@@ -6,7 +6,7 @@
   - [Requirements](https://github.com/codestates/Menuger/wiki/Requirements)
 ## :memo: 기록
   <details>
-    <summary>🗣️ 회의록</summary>
+    <summary>💬 회의록</summary>
     <ul>
       <li><a href="#">Week1</a></li>  
       <li><a href="#">Week2</a></li>  
