@@ -4,6 +4,7 @@
   - [Team Rules](https://github.com/codestates/Menuger/wiki/Team-Rules)
 ## :art: 기획
   - [Requirements](https://github.com/codestates/Menuger/wiki/Requirements)
+  - [Wire Frame](https://github.com/codestates/Menuger/wiki/Wire-Frame)
 ## :memo: 기록
   <details>
     <summary>💬 회의록</summary>
