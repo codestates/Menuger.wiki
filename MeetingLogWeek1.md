@@ -203,8 +203,14 @@ ex) 추천받은 끼니의 일부 식자재가 유저가 등록한 알러지 or 
 - 페이지는 랜딩, 레시피(+작성), 식단(+작성), 마이페이지로 구분 지었음.
 - 모바일 환경일 때를 대비한 반응형도 생각하여 작성하였음.
 
-# 📄 `DAY4 - TBD`
-## 2021.09.09 Thu (00:00 ~ 00:00)
+# 📄 `DAY4 - 플로우 차트, DB 스키마 작성`
+## 2021.09.09 Thu (09:00 ~ 18:05)
+#### [플로우 차트](https://github.com/codestates/Menuger/wiki/Flow-Chart)  
+- [Figma](https://www.figma.com/files/recent?fuid=864675670789814860)를 이용하여 유저 플로우를 도식화  
+#### [DB 스키마](https://github.com/codestates/Menuger/wiki/DB-Schema)  
+- [db diagram](https://dbdiagram.io/home)을 통해 스키마 작성  
+#### API 문서 
+- GitBook을 통해 진행중
 
 # 📄 `DAY5 - TBD`
 ## 2021.09.10 Fri (00:00 ~ 00:00)
