@@ -5,6 +5,7 @@
 ## :art: 기획
   - [Requirements](https://github.com/codestates/Menuger/wiki/Requirements)
   - [Wire Frame](https://github.com/codestates/Menuger/wiki/Wire-Frame)
+  - [Flow Chart](https://github.com/codestates/Menuger/wiki/Flow-Chart)
 ## :memo: 기록
   <details>
     <summary>💬 회의록</summary>
