@@ -206,7 +206,7 @@ ex) 추천받은 끼니의 일부 식자재가 유저가 등록한 알러지 or 
 # 📄 `DAY4 - 플로우 차트, DB 스키마 작성`
 ## 2021.09.09 Thu (09:00 ~ 18:05)
 #### [플로우 차트](https://github.com/codestates/Menuger/wiki/Flow-Chart)  
-- [Figma](https://www.figma.com/files/recent?fuid=864675670789814860)를 이용하여 유저 플로우를 도식화  
+- [Figma](https://www.figma.com)를 이용하여 유저 플로우를 도식화  
 #### [DB 스키마](https://github.com/codestates/Menuger/wiki/DB-Schema)  
 - [db diagram](https://dbdiagram.io/home)을 통해 스키마 작성  
 #### API 문서 
