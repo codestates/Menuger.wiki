@@ -6,7 +6,7 @@
   - [Requirements](https://github.com/codestates/Menuger/wiki/Requirements)
   - [Wire Frame](https://github.com/codestates/Menuger/wiki/Wire-Frame)
   - [Flow Chart](https://github.com/codestates/Menuger/wiki/Flow-Chart)
-  - [API Document]()
+  - [API Document](https://github.com/codestates/Menuger/wiki/API-Document)
   - [DB Schema](https://github.com/codestates/Menuger/wiki/DB-Schema)
   - [Deployment Architecture](https://github.com/codestates/Menuger/wiki/Deployment-Architecture)
 ## :memo: 기록
