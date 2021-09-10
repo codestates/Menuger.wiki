@@ -216,3 +216,7 @@ ex) 추천받은 끼니의 일부 식자재가 유저가 등록한 알러지 or 
 ## 2021.09.10 Fri (09:00 ~ 18:30)
 #### [API 문서](https://github.com/codestates/Menuger/wiki/API-Document)
 #### [Task card](https://github.com/codestates/Menuger/issues?q=label%3A%22issue+card%22+)
+#### 주말 계획
+ - 서비스 Logo 고민해보기
+ - 프로젝트 환경설정 및 구조 고민해보기
+ - 다음주 개발을 대비해 각자 필요한 사전학습
