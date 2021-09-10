@@ -212,7 +212,7 @@ ex) 추천받은 끼니의 일부 식자재가 유저가 등록한 알러지 or 
 #### API 문서 
 - GitBook을 통해 진행중
 
-# 📄 `DAY5 - TBD`
-## 2021.09.10 Fri (00:00 ~ 00:00)
-
-
+# 📄 `DAY5 - API 문서 작성 완료, Task card 작성`
+## 2021.09.10 Fri (09:00 ~ 18:30)
+#### [API 문서](https://github.com/codestates/Menuger/wiki/API-Document)
+#### [Task card]()
