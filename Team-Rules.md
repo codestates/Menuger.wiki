@@ -15,7 +15,10 @@
       - 각자 테스트를 진행해보고, 문제가 있으면 즉시 알리기
     - PR 요청에 대해 review가 끝나는대로 merge를 진행한 후 pull을 받기
 6. 각자 작업하는 곳이 겹치지 않게 자신의 작업 스페이스 확실히 하기
-7. 의견 대립 시, 의견 조율 될 때 까지 `Discussion Driven Development`
+7. `Discussion Driven Development` :family_man_girl_boy: 
+    - 의견 대립이 있을 때는 **`DDD`**
+    - 논리적으로, 이해하기 쉽게 의견을 전달한다
+    - 문제가 해결될 때까지 discussion을 한다
 8. 작업 중에는 [게더](https://www.gather.town/) 켜놓기
 9. PR을 요청하는 작업 단위
     - 컴포넌트 단위
