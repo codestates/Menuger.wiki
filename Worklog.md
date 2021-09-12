@@ -20,7 +20,7 @@
 </a> <br>
 <div markdown="1">       
 
-- Position: back-end
+- Position: front-end
 - stack:
 - contribution 
 
@@ -48,7 +48,7 @@
 </a> <br>     
 <div markdown="1">
   
-- Position: full-stack
+- Position: front-end
 - stack:
 - contribution
 
