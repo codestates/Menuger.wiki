@@ -1,6 +1,6 @@
 # 팀 규칙
-1. 월, 목 오후 5시에는 KPT 회고 시간 :thinking: 
-2. 화, 수, 금 오후 5시에는 Dev-Log 작성 (월, 목은 KPT 회고 이후에 작성) :writing_hand: 
+1. `월, 목` 오후 `5시`에는 KPT 회고 시간 :thinking: 
+2. `화, 수, 금` 오후 `5시`에는 Dev-Log 작성 (월, 목은 KPT 회고 이후에 작성) :writing_hand: 
 3. 활발하고 자유로운 소통 :speech_balloon: 
     - 부탁을 하는 팀원은, 해당 요구의 필요성에 대해 어필하기 :pray:
     - 요청을 들어주지 못할 상황일 때, 이유를 확실히 하기 :no_entry_sign: 
