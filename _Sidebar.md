@@ -31,5 +31,6 @@
       <li><a href="https://worker-k.tistory.com/entry/git-stash-%EC%82%AC%EC%9A%A9%EB%B2%95-%EA%B9%83-%EC%8A%A4%ED%83%9C%EC%8B%9C%EB%8A%94-%EC%96%B4%EB%96%A4%EC%83%81%ED%99%A9%EC%97%90%EC%84%9C-%ED%95%84%EC%9A%94%ED%95%A0%EA%B9%8C-branch-commit%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%EB%8B%A8%EC%9C%84">git stash 사용법</a></li>
       <li><a href="https://docs.microsoft.com/ko-kr/azure/architecture/best-practices/api-design">RESTful web API 디자인</a></li>
       <li><a href="https://reactjs.org/blog/2020/09/22/introducing-the-new-jsx-transform.html#removing-unused-react-imports">import React from 'react' 이제 그만!</a></li>
+      <li><a href="https://blog.ull.im/engineering/2019/03/10/logs-on-git.html">커밋 컨벤션</a></li>
     </ul>
   </details>
