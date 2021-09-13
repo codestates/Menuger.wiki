@@ -53,12 +53,7 @@ Feat: Add get data api function
 ## json 파일 설정 (기본 설정파일이 존재함)
 - .eslintrc.json
 - .prettierrc.json
-# 주요 규칙
 
-- space는 두 칸, 탭 사용 x
-- 오직 single quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
-- var 는 사용하지 않습니다.
-- 키워드 다음엔 스페이스 하나를 띄워주세요.
 # 브랜치 이름 형식
 |종류|	사용패턴|	특징|
 |:---:|:---:|:---|
