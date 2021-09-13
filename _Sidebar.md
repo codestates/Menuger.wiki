@@ -14,7 +14,7 @@
     <summary>💬 회의록</summary>
     <ul>
       <li><a href="https://github.com/codestates/Menuger/wiki/MeetingLogWeek1">Week1</a></li>  
-      <li><a href="#">Week2</a></li>  
+      <li><a href="https://github.com/codestates/Menuger/wiki/MeetingLogWeek2">Week2</a></li>  
       <li><a href="#">Week3</a></li>
       <li><a href="#">Week4</a></li>
     </ul>
