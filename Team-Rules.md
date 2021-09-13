@@ -85,5 +85,5 @@ ClientSide
 ## 폴더 이름 - Pascal-case (복수형)
 ClientSides
 ## node & npm 버전 통일
-Node
-NPM
+Node : v14.17.5   
+NPM : v6.14.14
