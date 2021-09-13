@@ -50,10 +50,9 @@ Feat: Add get data api function
 - eslint-config-prettier
 - eslint-plugin-prettier
 - eslint (서버만) 
-## json 파일 설정
+## json 파일 설정 (기본 설정파일이 존재함)
 - .eslintrc.json
 - .prettierrc.json
-
 # 주요 규칙
 
 - space는 두 칸, 탭 사용 x
