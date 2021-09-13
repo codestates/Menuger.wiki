@@ -45,8 +45,14 @@ Feat: Add get data api function
 !BREAKING CHANGE: change API arguments
 ```
 # Lint 규칙
-- semistandard 를 따릅니다. (보류)
-- React에 내장되어있는 ESLint를 사용
+## npm 패키지 설치
+- prettier
+- eslint-config-prettier
+- eslint-plugin-prettier
+- eslint (서버만) 
+## json 파일 설정
+- .eslintrc.json
+- .prettierrc.json
 
 # 주요 규칙
 
