@@ -32,7 +32,7 @@
       <li><a href="https://docs.microsoft.com/ko-kr/azure/architecture/best-practices/api-design">RESTful web API 디자인</a></li>
       <li><a href="https://bit.ly/391hC8N">import React from 'react' 멈춰!</a></li>
       <li><a href="https://blog.ull.im/engineering/2019/03/10/logs-on-git.html">커밋 컨벤션</a></li>
-      <li><a href="https://bit.ly/3tFw7s4">Client https 구축</a></li>
-      <li><a href="https://artiiicy.tistory.com/18">Server https 구축</a></li>
+      <li><a href="https://bit.ly/3tFw7s4">AWS 서비스를 이용하여 Client https 구축</a></li>
+      <li><a href="https://artiiicy.tistory.com/18">AWS 서비스를 이용하여 Server https 구축</a></li>
     </ul>
   </details>
