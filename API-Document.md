@@ -8,12 +8,12 @@
 </details>
 <details>
 <summary>[GET] Authorization</summary>
-<img src="https://user-images.githubusercontent.com/68040092/132814617-6685de37-1fcd-487f-b666-b88ccdd7df0e.png" />
+<img src="https://user-images.githubusercontent.com/68040092/133374277-1d3058e7-6ab4-4f75-b393-e2a6be71157c.png" />
 <img src="https://user-images.githubusercontent.com/68040092/132814621-3d91c2f6-8db4-40c4-b093-a6da1610ab54.png" />
 </details>
 <details>
 <summary>[POST] Sign out</summary>
-<img src="https://user-images.githubusercontent.com/68040092/132814893-548e4a41-8747-459e-a633-955def88a079.png" />
+<img src="https://user-images.githubusercontent.com/68040092/133374417-d668bbf1-5f7d-47b2-81ad-3eef88e4beff.png" />
 <img src="https://user-images.githubusercontent.com/68040092/132814896-279487f4-8819-4ba7-ac37-aabe16c88cd2.png" />
 </details>
 <details>
@@ -38,12 +38,12 @@
 </details>
 <details>
 <summary>[GET] Get userInfo </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132815832-9cf457db-7fe7-4ce7-a72e-df63946ecbe2.png" />
+<img src="https://user-images.githubusercontent.com/68040092/133374710-5b906e00-6782-4091-9eb5-278bd2eff2af.png" />
 <img src="https://user-images.githubusercontent.com/68040092/132815838-b92dbc34-7021-4cc6-b8ea-ed704a7613bf.png" />
 </details>
 <details>
 <summary>[PATCH] Update userInfo </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132816040-aa612f97-684b-4f28-952f-7f96cd864352.png" />
+<img src="https://user-images.githubusercontent.com/68040092/133374639-7457d0e6-8184-4d7b-a4f7-d4aeac0cbdac.png" />
 <img src="https://user-images.githubusercontent.com/68040092/132816045-244a05bc-91b7-4761-8ed4-ac7d14006eea.png" />
 </details>
 
@@ -61,16 +61,10 @@
 <img src="https://user-images.githubusercontent.com/68040092/132816554-558b0163-d5fa-462f-a1ee-f1ec5e2e0dfd.png" />
 </details>
 <details>
-<summary>[GET] Read Post list </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132816797-18c044d4-e09c-4712-a170-5915ffa598cc.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132816799-d2631a9c-059f-4e97-8ab7-dfac5fbe0044.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132816804-3205cbb4-a4f8-4281-a0b8-13ccba8d3236.png" />
-</details>
-<details>
-<summary>[GET] Search Post </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132817071-2f4e2819-76c6-48d2-9849-2b55b7ab8921.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132817077-e33b2622-3f91-4832-86b5-5f9931aa2266.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132817080-a6bc5f2b-9cd7-4e9d-8e7a-8591b72cc2b8.png" />
+<summary>[GET] Get Post list </summary>
+<img src="https://user-images.githubusercontent.com/68040092/133374965-61a1450d-145f-491a-9b41-3e8387a7c8fe.png" />
+<img src="https://user-images.githubusercontent.com/68040092/133374967-949af11b-4de1-4d7d-9f20-a7f7cae9c6d3.png" />
+<img src="https://user-images.githubusercontent.com/68040092/133374970-17e2925b-3416-41ae-b55f-903dde475da9.png" />
 </details>
 <details>
 <summary>[PATCH] Update Post </summary>
