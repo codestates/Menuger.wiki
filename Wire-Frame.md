@@ -2,13 +2,13 @@
 
 <details>
 <summary>랜딩 페이지</summary>
-<img src="https://share.balsamiq.com/c/bCy1BuvcfqrsntZZfnznve.png" />
+<img src="https://share.balsamiq.com/c/26zA6Tviqf7fAj1PEPq4WV.png" />
 <img src="https://share.balsamiq.com/c/7zi1naLG6piFCXDsFGgxFq.png" />
 </details>
 <details>
 <summary>레시피 페이지</summary>
-<img src="https://share.balsamiq.com/c/kFAAkXknZR1YgcMLkaG3r1.png" />
-<img src="https://share.balsamiq.com/c/414Hwq1ZS8MuRposRA4KcN.png" />
+<img src="https://share.balsamiq.com/c/dpyFTX45eqxV9YMmYGQTJv.png" />
+<img src="https://share.balsamiq.com/c/wdrSF6Qr32v1zDoYgDhco7.png" />
 </details>
 <details>
 <summary>레시피 작성 페이지</summary>
@@ -18,7 +18,7 @@
 <details>
 <summary>식단 페이지</summary>
 <img src="https://share.balsamiq.com/c/uWAdh1riML4fHPTXAFehz3.png" />
-<img src="https://share.balsamiq.com/c/aBAtbei6UW3BzBh1d3WUwv.png" />
+<img src="https://share.balsamiq.com/c/2nt3tyyckDtcwgGcV7qLQ1.png" />
 </details>
 <details>
 <summary>식단 작성 페이지</summary>
