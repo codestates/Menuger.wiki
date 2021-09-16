@@ -21,6 +21,9 @@
   </details>
   <details>
     <summary>:brain: 기술 공유</summary>
+    <ul>
+    <li><a href="https://github.com/codestates/Menuger/wiki/AWS-S3%EC%97%90-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%98%AC%EB%A6%AC%EA%B8%B0">AWS S3에 이미지 올리기</a></li>
+    </ul>
   </details>
   <details>
     <summary>:thinking: 트러블슈팅</summary>
