@@ -66,3 +66,6 @@
   - 지찬
     - 에디터 작업 예정
     - image를 URL로 바꿔주는 작업에서 서버에서의 작업은 DB 구축이 완료된 이후에 할 예정
+  - FE 공통
+    - @media max-width 기준 값 정해야함
+    - body의 padding 또는 margin 값
