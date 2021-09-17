@@ -67,5 +67,5 @@
     - 에디터 작업 예정
     - image를 URL로 바꿔주는 작업에서 서버에서의 작업은 DB 구축이 완료된 이후에 할 예정
   - FE 공통
-    - @media max-width 기준 값 정해야함
-    - body의 padding 또는 margin 값
+    - @media max-width 기준 값 정해야함 => 768px 로 결정
+    - body의 padding 또는 margin 값 => 최대 1130px 로 결정(width 기준, 네이버 참고)
