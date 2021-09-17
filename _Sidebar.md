@@ -27,6 +27,9 @@
   </details>
   <details>
     <summary>:thinking: 트러블슈팅</summary>
+    <ul>
+      <li><a href="https://github.com/codestates/Menuger/issues/76">DB 구축 후 첫 배포할 때 발생한 오류</a></li>
+    </ul>
   </details>
   <details>
     <summary>:link: 참고 링크</summary>
