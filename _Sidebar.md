@@ -41,5 +41,6 @@
       <li><a href="https://bit.ly/3tFw7s4">AWS를 이용하여 Client https 구축</a></li>
       <li><a href="https://developer111.tistory.com/21">AWS를 이용하여 Server https 구축</a></li>
       <li><a href="https://codesandbox.io/s/vsoo8?file=/src/scroller.js:203-214">One page Scroll 참고자료</a></li>
+      <li><a href="https://blog.sonim1.com/220">React 이벤트 핸들러 네이밍</a></li>
     </ul>
   </details>
