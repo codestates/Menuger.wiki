@@ -29,6 +29,7 @@
     <summary>:thinking: 트러블슈팅</summary>
     <ul>
       <li><a href="https://github.com/codestates/Menuger/issues/76">DB 구축 후 첫 배포할 때 발생한 오류</a></li>
+      <li><a href="https://github.com/codestates/Menuger/wiki/Axios-%EC%82%AC%EC%9A%A9%EC%8B%9C-%EC%84%9C%EB%B2%84-response%EA%B0%80-%EB%B0%9B%EC%95%84%EC%A7%80%EC%A7%80-%EC%95%8A%EC%9D%84-%EB%95%8C">axios 사용시 서버에서 response가 받아지지 않을 때</a></li>
     </ul>
   </details>
   <details>
