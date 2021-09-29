@@ -3,28 +3,23 @@
 ## 회원 API
 <details>
 <summary>[POST] Sign in</summary>
-<img src="https://user-images.githubusercontent.com/68040092/132814197-8cbaa4ce-232f-40ea-a853-5ccfc9f79138.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132814205-81b26ac4-d2a7-482c-bfd3-8609c985ba82.png" />
-</details>
-<details>
-<summary>[GET] Authorization</summary>
-<img src="https://user-images.githubusercontent.com/68040092/133374277-1d3058e7-6ab4-4f75-b393-e2a6be71157c.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132814621-3d91c2f6-8db4-40c4-b093-a6da1610ab54.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135202747-4c8709cd-efec-4a50-813f-9aea64d6b295.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135202753-401d7fd7-0815-47e1-b645-8dd2d06bda30.png" />
 </details>
 <details>
 <summary>[POST] Sign out</summary>
-<img src="https://user-images.githubusercontent.com/68040092/133374417-d668bbf1-5f7d-47b2-81ad-3eef88e4beff.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132814896-279487f4-8819-4ba7-ac37-aabe16c88cd2.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135202757-d5ec279a-b618-4cdb-bef4-fdcf08fc6d0f.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135202759-ed931815-72de-48b4-8b86-a943c3cac65b.png" />
 </details>
 <details>
 <summary>[POST] Sign up</summary>
-<img src="https://user-images.githubusercontent.com/68040092/132815056-b52e8bad-b13f-4587-9a02-25bcf0375eb6.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132815062-229f1f0e-f9b8-4068-9e0c-edf746cbc26a.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135202761-e72f1873-0f8b-4509-924d-faf1bc2f84e5.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135202765-5a294253-d6a8-4a0e-8b0f-640a4e378f8d.png" />
 </details>
 <details>
 <summary>[DELETE] Delete Account </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132815181-92f337e9-4f4c-41e9-a37d-fd1a00db9201.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132815184-9c8b1628-6d98-49ea-b7a0-e36f06e145fb.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135202767-402d7861-306a-4dae-a492-cf154cd002fc.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135202770-5ec59010-6c2d-425d-8ffc-356ab3e0f3a0.png" />
 </details>
 <details>
 <summary>[GET] Kakao Sign in </summary>
@@ -38,13 +33,14 @@
 </details>
 <details>
 <summary>[GET] Get userInfo </summary>
-<img src="https://user-images.githubusercontent.com/68040092/133374710-5b906e00-6782-4091-9eb5-278bd2eff2af.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132815838-b92dbc34-7021-4cc6-b8ea-ed704a7613bf.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203059-4e523cb6-5cd1-4838-a569-c039e7b364eb.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203061-fd22b3b4-d4c2-4e02-bdfa-ef663a923be0.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203062-f7db9174-3e54-45e0-a82a-b959df19505c.png" />
 </details>
 <details>
 <summary>[PATCH] Update userInfo </summary>
-<img src="https://user-images.githubusercontent.com/68040092/133374639-7457d0e6-8184-4d7b-a4f7-d4aeac0cbdac.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132816045-244a05bc-91b7-4761-8ed4-ac7d14006eea.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203169-707a46f7-05f9-4153-ae11-f44537aae51a.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203174-b5446ac2-5878-4150-af8b-0c52559259b2.png" />
 </details>
 
 ## 게시물 API
