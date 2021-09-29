@@ -45,6 +45,7 @@
   - conflict 발생한 PR 처리
   - 사람 캐릭터가 들어간 Logo 검토
   - 개발환경 port 수정
+  - BE 변경된 스키마 설명
 - 진행중인 작업  
   - 경윤: BE 코드 리팩토링, 수정 + social login + wiki, README.md 업데이트  
   - 병대: 헤더 수정 후 검색창 구현 중  
