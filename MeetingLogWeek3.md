@@ -41,16 +41,16 @@
 
 # 📄 `DAY13 - Requirements 재검토`
 ## 2021.09.29 Wed (09:00 ~ 18:00)
-### 아침 회의(09: 10:30)
-경윤: social login + wiki 업데이트
-병대: 검색창 관련 
-지찬: social login + 레시피 등록 및 확인
+- 아침 회의(09: 10:30)
+  - conflict 발생한 PR 처리
+  - 사람 캐릭터가 들어간 Logo 검토
+  - 개발환경 port 수정
+- 진행중인 작업  
+  - 경윤: BE 코드 리팩토링, 수정 + social login + wiki, README.md 업데이트  
+  - 병대: 헤더 수정 후 검색창 구현 중  
+  - 지훈: drag & drop 구현 마무리 단계 => redux에 렌더링과 상관없는 값을 저장하여 오류 수정  
+  - 지찬: social login + 레시피 작성 페이지 추가작업  
 
-1. 쿠키 접근 못하기 때문에 res.json() 데이터 반환해야 한다.
-2. FE/BE port 
-3. Header 드랍다운 메뉴 
-4. milestone 
-5. resolve conflict 해야함 github
 
 # 📄 `DAY14 - TBD`
 ## 2021.09.30 Thu (09:00 ~ 18:00)
