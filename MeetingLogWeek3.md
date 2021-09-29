@@ -39,9 +39,18 @@
   - 유저 정보 조회할 때 좋아요, 북마크에 각 게시물에 해당하는 정보를 필요한 필드만 매핑하여 넣기
     - 작성자, 제목, 썸네일, CreatedAt, UpdatedAt 이 필요
 
-# 📄 `DAY13 - TBD`
+# 📄 `DAY13 - Requirements 재검토`
 ## 2021.09.29 Wed (09:00 ~ 18:00)
+### 아침 회의(09: 10:30)
+경윤: social login + wiki 업데이트
+병대: 검색창 관련 
+지찬: social login + 레시피 등록 및 확인
 
+1. 쿠키 접근 못하기 때문에 res.json() 데이터 반환해야 한다.
+2. FE/BE port 
+3. Header 드랍다운 메뉴 
+4. milestone 
+5. resolve conflict 해야함 github
 
 # 📄 `DAY14 - TBD`
 ## 2021.09.30 Thu (09:00 ~ 18:00)
