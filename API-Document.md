@@ -69,7 +69,7 @@
 <details>
 <summary>[DELETE] Delete Post </summary>
 <img src="https://user-images.githubusercontent.com/68040092/135203603-4cfdc2e3-b8a4-45a3-8348-56670c7a6982.png" />
-<img src="https://user-images.githubusercontent.com/68040092/135203606-88ed0ad1-5686-4abd-9560-491dd71da4c5.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135207819-3f9c50f9-8496-40be-8106-098b2e0b2199.png" />
 </details>
 
 ## 식단 게시물 API
@@ -99,7 +99,7 @@
 <details>
 <summary>[DELETE] Delete Post </summary>
 <img src="https://user-images.githubusercontent.com/68040092/135204357-a12d35f1-4581-4570-b166-e0dc4b16504c.png" />
-<img src="https://user-images.githubusercontent.com/68040092/135204358-fbc45dda-2537-4305-9d41-06e629821670.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135207713-f4106435-8ce1-4b36-80f2-6418f35013b1.png" />
 </details>
 
 ## 댓글 API
