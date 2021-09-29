@@ -106,49 +106,74 @@
 
 <details>
 <summary>[POST] Create Comment </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132817762-305d4d0f-2965-467e-8d83-1bdb6c69b742.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132817765-0e4a96af-5901-4218-930b-82df914bd74c.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204680-d05b5c34-b017-45a9-aa56-561713ed7d0a.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204682-0b8b6bc5-82c9-4f63-a29c-fdc159af3fad.png" />
+</details>
+<details>
+<summary>[POST] Read Comment </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135204684-509294a5-6ba4-44b5-b4a4-b246879026bc.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204686-f3d6f060-5feb-441b-8be3-9631a4572272.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204687-081617c0-e52a-40a7-a7f0-74e5cc0c6b1e.png" />
 </details>
 <details>
 <summary>[PATCH] Update Comment </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132817868-0140cd01-f1fb-4b02-884a-4c5ee925818b.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132817875-e1349653-98cc-4a7e-b040-3a1058a949a1.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204689-dd8379e9-882a-47d2-aae6-1de549df566d.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204690-bfebfb87-5865-44c8-a2db-bf7556ebe35f.png" />
 </details>
 <details>
 <summary>[DELETE] Delete Comment </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132818156-0554643b-1bac-4d98-bb6b-c3170700789e.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132818159-cd7747d7-ce89-4c47-8032-7b56ae4df836.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204693-174ff200-c279-4804-8b23-d6a4f870e381.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204694-18aeb286-7d41-411a-9128-2c658f8ec8a9.png" />
 </details>
 
 ## 좋아요, 북마크, 구독 API
 
 <details>
-<summary>[POST] Create like </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132818291-8e2fa1e7-39dc-4f1d-a725-82f552ca2909.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132818296-2303f92d-88a3-464e-849f-5aac185c3c90.png" />
+<summary>[POST] Uplike </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135205020-f68070ff-73be-49e2-849c-1f3abd79e8a6.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135205023-f660c9a2-7703-41f6-a3d4-f6125afbde3a.png" />
 </details>
 <details>
-<summary>[DELETE] Delete like </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132818522-7513c226-c138-4bec-9273-8288596cc142.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132818531-aec88d3d-0062-4aa0-a684-b82f20eb3354.png" />
+<summary>[DELETE] Unlike </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135205024-e4ce84aa-412c-408d-bb98-edcf67974e6e.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135205026-ce9a64c9-9b72-4570-a318-6a8b816fab38.png" />
 </details>
 <details>
 <summary>[POST] Create bookmark </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132818717-2153069b-7ccd-4eda-819e-513d16d10641.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132818721-92e8e577-1ca8-4d50-8b1c-8662b6033cf1.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135205476-58188acb-41fd-42be-bb68-5d3c46ccb3e9.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135205477-65cbb81a-6755-4492-a4de-a73d9df3720e.png" />
 </details>
 <details>
 <summary>[DELETE] Delete bookmark </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132818818-c4ce9362-fe4e-4e09-a9ad-f5b301bc454b.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132818822-66630417-b3c8-4bb2-85df-10d247beee03.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135205478-73a3b444-d8d4-4043-85c6-61283fc2dc5c.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135205480-e408a245-308c-4829-932f-dca6f91bdfb5.png" />
 </details>
 <details>
-<summary>[POST] Create Subscription </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132818964-3bd22ca4-b52a-47d3-8ee3-405322ed9665.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132818972-81e13211-91b1-4221-8551-394d1d99c787.png" />
+<summary>[POST] Create Subscribe </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135205623-56a3790d-76e6-43da-8687-33dfeb261416.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135205627-72d561bd-7ae8-4f91-bd53-dd1dd04056d1.png" />
 </details>
 <details>
-<summary>[DELETE] Delete Subscription </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132819117-14fca4fd-9c17-4747-af67-98d3cf632c29.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132819118-a412c349-4b7e-4e0e-9433-a0df51424528.png" />
+<summary>[DELETE] Delete Subscribe </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135205628-7cb1dd08-53e0-4f18-9e56-6ee6859396f8.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135205630-c13a661c-200d-49cf-8089-9a61766de003.png" />
+</details>
+
+## 검색 API
+<details>
+<summary>[POST] Search Post </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135205921-f10b395e-011a-4ce3-adfc-b9a53230d8f5.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135205924-5afa82c4-e721-4a51-a071-3644d2a13ca1.png" />
+</details>
+
+## 중복 검사 API
+<details>
+<summary>[POST] Nickname Validation </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135205928-d67db57a-c4b4-4bff-b4e7-5bd7bb1b061f.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135205930-d62f04e2-2dac-44d3-86f3-ff94dac13b2e.png" />
+</details>
+<details>
+<summary>[POST] Email Validation </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135205933-75387982-ed1d-4bef-981e-697a4afa53f9.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135205935-6f976077-2eb7-4b09-92c8-e2b103496c08.png" />
 </details>
