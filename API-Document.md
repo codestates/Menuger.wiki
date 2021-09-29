@@ -43,34 +43,63 @@
 <img src="https://user-images.githubusercontent.com/68040092/135203174-b5446ac2-5878-4150-af8b-0c52559259b2.png" />
 </details>
 
-## 게시물 API
+## 레시피 게시물 API
 
 <details>
 <summary>[POST] Create Post </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132816223-37bbb74c-e993-4d3e-b794-b0f38b9b20a9.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132816230-0e66290e-c1b2-4a90-8bbc-b8c54e9e4713.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203406-78886a90-ca87-42c0-a5c2-7a3ec5bf5af7.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203411-ccd89812-5838-49be-9884-4fbaf4462c38.png" />
 </details>
 <details>
 <summary>[GET] Read Post </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132816544-c9d3dfbf-8d5d-485e-a2e2-d681ca375326.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132816548-a670a4f7-33e9-4d35-9901-eb9560adb768.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132816554-558b0163-d5fa-462f-a1ee-f1ec5e2e0dfd.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203412-7243226d-143f-4fb3-b9e4-a952fca9643a.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203414-3b0b58b1-ccaf-427d-82fa-513b9f0a5bb5.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203415-973944a7-9267-4828-92c9-66ece4b997a4.png" />
 </details>
 <details>
 <summary>[GET] Get Post list </summary>
-<img src="https://user-images.githubusercontent.com/68040092/133374965-61a1450d-145f-491a-9b41-3e8387a7c8fe.png" />
-<img src="https://user-images.githubusercontent.com/68040092/133374967-949af11b-4de1-4d7d-9f20-a7f7cae9c6d3.png" />
-<img src="https://user-images.githubusercontent.com/68040092/133374970-17e2925b-3416-41ae-b55f-903dde475da9.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203585-07250f4d-478c-4e77-8e59-0fc27eb4efff.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203594-88e5dd25-4195-4ada-a1d2-434571c1d834.png" />
 </details>
 <details>
 <summary>[PATCH] Update Post </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132817382-b0175d53-fc0b-4e64-a074-3941b0d55dde.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132817392-d55ea66c-b6b7-4788-a551-b5f2bbf368c0.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203597-1788a312-335e-405b-9b64-a82be7a01a81.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203601-deb03b1d-1b08-4b67-98b0-602e9b246ab7.png" />
 </details>
 <details>
 <summary>[DELETE] Delete Post </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132817528-5f83ec65-a1ec-4683-a719-919b5e9f46f7.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132817532-5279a246-d63b-427c-b801-0a9793cb3925.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203603-4cfdc2e3-b8a4-45a3-8348-56670c7a6982.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135203606-88ed0ad1-5686-4abd-9560-491dd71da4c5.png" />
+</details>
+
+## 식단 게시물 API
+
+<details>
+<summary>[POST] Create Post </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135204140-de350b19-71d5-4b95-b912-2d364c64f522.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204146-e7304d29-cab6-45e3-8676-1a2dc2ea706d.png" />
+</details>
+<details>
+<summary>[GET] Read Post </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135204148-d16123fd-f637-4513-9e3a-0ec0610cb037.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204149-ea3d81b8-c6f8-4194-9391-d5411792961e.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204151-a45ed1c6-55c0-401d-b534-3c9f082bcba7.png" />
+</details>
+<details>
+<summary>[GET] Get Post list </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135204343-b5d4c707-959f-40c9-b5c5-4cf3de7302ce.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204347-295d3445-48e3-46ca-b166-d804454f536a.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204350-8a7b5959-0701-4eb9-a3ec-2c107fd762ea.png" />
+</details>
+<details>
+<summary>[PATCH] Update Post </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135204351-55799618-6a4a-497c-bf37-d5485c654638.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204355-1b47682d-5a6e-4258-9c0b-173448bd8fbf.png" />
+</details>
+<details>
+<summary>[DELETE] Delete Post </summary>
+<img src="https://user-images.githubusercontent.com/68040092/135204357-a12d35f1-4581-4570-b166-e0dc4b16504c.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135204358-fbc45dda-2537-4305-9d41-06e629821670.png" />
 </details>
 
 ## 댓글 API
