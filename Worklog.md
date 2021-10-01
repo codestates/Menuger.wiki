@@ -12,7 +12,7 @@
 - contribution
   - Node.js 기반 서버 구현
   - mongoDB와 서버 연결 구현
-  - 클라이언트/서버 배포 자동화 구현
+  - AWS를 이용하여 클라이언트/서버 배포 자동화 구현
   - API 문서 작성
   - Flow Chart 작성
 
