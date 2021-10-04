@@ -23,13 +23,8 @@
 </details>
 <details>
 <summary>[GET] Kakao Sign in </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132815390-1106344c-d1d3-4e62-95ec-b418fe53baf7.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132815397-b64022a3-c8d9-4893-897f-70fc2dda8003.png" />
-</details>
-<details>
-<summary>[GET] Kakao Callback </summary>
-<img src="https://user-images.githubusercontent.com/68040092/132815630-75bb5545-0adf-4273-9f3a-f005720abff5.png" />
-<img src="https://user-images.githubusercontent.com/68040092/132815634-3e1a357d-546c-42d7-82f7-3ed959323f1e.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135783261-60c26b74-e3d6-4d25-af89-05c6179c20bf.png" />
+<img src="https://user-images.githubusercontent.com/68040092/135783262-98ed69a8-2178-4072-8055-431cc33561cf.png" />
 </details>
 <details>
 <summary>[GET] Get userInfo </summary>
