@@ -10,7 +10,7 @@
 - Role : Team Leader
 - Position: back-end
 - stack: `Node.js` `Express.js` `MongoDB` `Mongoose` `JsonWebToken` `AWS` `Axios`
-- works <br>
+- contribution <br>
 
    **Bare-Minimum**
   - `Express.js`를 사용하여 서버 구축
