@@ -38,8 +38,8 @@
 <img src="https://user-images.githubusercontent.com/68040092/135203174-b5446ac2-5878-4150-af8b-0c52559259b2.png" />
 </details>
 <details>
-<summary>[GET] Get User interaction Count </summary>
-<img src="https://user-images.githubusercontent.com/68040092/136162729-e6a79d14-f924-48c3-807e-95d9b7a3f2c2.png" />
+<summary>[GET] Get User interaction Info </summary>
+<img src="https://user-images.githubusercontent.com/68040092/136162957-38cedd7a-2867-4a7a-b40d-ebac50ca96a1.png" />
 <img src="https://user-images.githubusercontent.com/68040092/136162733-cd73685c-05bd-440e-933a-bb93bac53a35.png" />
 </details>
 
