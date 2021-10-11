@@ -70,7 +70,7 @@
   
 - Role : Team Member
 - Position: front-end
-- stack:
+- stack: JavaScript, React, Redux, styled-components, MongoDB, AWS S3, OAuth 
 - contribution
     1. 로컬 로그인, 카카오 소셜 로그인
     2. AWS S3를 통한 이미지 업로드 및 에디터 적용(레시피 포스트 작성/편집 기능)
