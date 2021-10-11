@@ -1,5 +1,5 @@
 # About
-![header](https://capsule-render.vercel.app/api?text=capsule_render&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=slice&text=Menuger&rotate=8&color=ffcd36&fontAlign=80&fontAlignY=30)
 
 '오늘 점심 뭐 먹지?'   
 '가성비 좋은 식단은 없을까?'    
