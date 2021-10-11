@@ -8,7 +8,7 @@
 <div markdown="1">
 
 - Role : Team Leader
-- Position: back-end
+- Position: Back-end
 - stack: `Node.js` `Express.js` `MongoDB` `Mongoose` `JsonWebToken` `AWS` `Axios`
 - contribution <br>
 
@@ -39,7 +39,7 @@
 <div markdown="1">       
 
 - Role : Team Member
-- Position: front-end
+- Position: Front-end
 - stack:
 - contribution 
 
@@ -54,7 +54,7 @@
 <div markdown="1">       
 
 - Role : Team Member
-- Position: front-end
+- Position: Front-end
 - stack:
 - contribution
 
@@ -69,7 +69,7 @@
 <div markdown="1">
   
 - Role : Team Member
-- Position: front-end
+- Position: Front-end
 - stack: JavaScript, React, Redux, styled-components, MongoDB, AWS S3, OAuth 
 - contribution
     1. 로컬 로그인, 카카오 소셜 로그인
