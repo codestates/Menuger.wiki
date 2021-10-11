@@ -70,7 +70,7 @@
   
 - Role : Team Member
 - Position: Front-end
-- Stack: JavaScript, React, Redux, styled-components, MongoDB, AWS S3, OAuth 
+- Stack: JavaScript, React, Redux, styled-components, MongoDB, AWS S3
 - Contribution
   1. 회원가입, 로컬 로그인, 카카오 소셜 로그인, 로그인 상태유지
   2. [TOAST UI Editor](https://ui.toast.com/tui-editor) 적용(레시피 작성/편집)
