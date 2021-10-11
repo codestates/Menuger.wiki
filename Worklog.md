@@ -9,8 +9,8 @@
 
 - Role : Team Leader
 - Position: Back-end
-- stack: `Node.js` `Express.js` `MongoDB` `Mongoose` `JsonWebToken` `AWS` `Axios`
-- contribution <br>
+- Stack: `Node.js` `Express.js` `MongoDB` `Mongoose` `JsonWebToken` `AWS` `Axios`
+- Contribution <br>
 
    **Bare-Minimum**
   - `Express.js`를 사용하여 서버 구축
@@ -40,8 +40,8 @@
 
 - Role : Team Member
 - Position: Front-end
-- stack:
-- contribution 
+- Stack:
+- Contribution 
 
 </div>
 </details>
@@ -55,8 +55,8 @@
 
 - Role : Team Member
 - Position: Front-end
-- stack:
-- contribution
+- Stack:
+- Contribution
 
 </div>
 </details>
@@ -70,8 +70,8 @@
   
 - Role : Team Member
 - Position: Front-end
-- stack: JavaScript, React, Redux, styled-components, MongoDB, AWS S3, OAuth 
-- contribution
+- Stack: JavaScript, React, Redux, styled-components, MongoDB, AWS S3, OAuth 
+- Contribution
     1. 로컬 로그인, 카카오 소셜 로그인
     2. AWS S3를 통한 이미지 업로드 및 에디터 적용(레시피 포스트 작성/편집 기능)
     3. 게시글 카드 리스트 반응형 구현 및 조건에 따른 검색, 정렬, 무한 스크롤링
