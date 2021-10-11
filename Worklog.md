@@ -72,13 +72,17 @@
 - Position: Front-end
 - Stack: JavaScript, React, Redux, styled-components, MongoDB, AWS S3, OAuth 
 - Contribution
-    1. 로컬 로그인, 카카오 소셜 로그인
-    2. AWS S3를 통한 이미지 업로드 및 에디터 적용(레시피 포스트 작성/편집 기능)
-    3. 게시글 카드 리스트 반응형 구현 및 조건에 따른 검색, 정렬, 무한 스크롤링
-    4. 재사용 가능한 커스텀 훅(custom hook) 구현  
-      - [react-toastify](https://www.npmjs.com/package/react-toastify) 와 같은 custom notification hook  
-      - modal, dropdown hook  
-      - 키입력에 따른 이벤트 수행 hook, 무한 스크롤 hook  
+  1. 회원가입, 로컬 로그인, 카카오 소셜 로그인, 로그인 상태유지
+  2. [TOAST UI Editor](https://ui.toast.com/tui-editor) 적용(레시피 작성/편집)
+  3. AWS S3를 통한 이미지 관리
+  4. 카드 리스트 반응형 구현 및 조건에 따른 검색, 정렬, 무한 스크롤
+  5. 카드 컴포넌트에 대한 구독, 북마크, 좋아요
+  6. 마이페이지 > 회원정보 수정
+  7. 재사용 가능한 커스텀 훅(custom hook)  
+     - [react-toastify](https://www.npmjs.com/package/react-toastify)와 같은 notification hook  
+     - modal, dropdown hook  
+     - 키입력에 따른 이벤트 수행 hook, 무한 스크롤 hook  
+  8. 다크모드
 
 </div>
 </details>
