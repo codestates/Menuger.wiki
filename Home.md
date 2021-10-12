@@ -1,4 +1,3 @@
-# About
 ![header](https://capsule-render.vercel.app/api?type=slice&text=Menuger&rotate=8&color=ffcd36&fontAlign=80&fontAlignY=30&fontColor=3e3c3c)
 
 '오늘 점심 뭐 먹지?'   
