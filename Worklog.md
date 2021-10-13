@@ -42,12 +42,12 @@
 - Position: Front-end
 - Stack: `Javascript` `React` `Redux` `styled-component` `Axios`
 - Contribution
-  1. Header / Footer
-  2. LandingPage
+  - Header / Footer
+  - LandingPage
     - Page Scroller
     - Random Slot Machine
-  3. Search bar
-  4. Mypage
+  - Search bar
+  - Mypage
 
 
 </div>
