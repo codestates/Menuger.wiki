@@ -40,8 +40,15 @@
 
 - Role : Team Member
 - Position: Front-end
-- Stack:
-- Contribution 
+- Stack: `Javascript` `React` `Redux` `styled-component` `Axios`
+- Contribution
+  1. Header / Footer
+  2. LandingPage
+    - Page Scroller
+    - Random Slot Machine
+  3. Search bar
+  4. Mypage
+
 
 </div>
 </details>
