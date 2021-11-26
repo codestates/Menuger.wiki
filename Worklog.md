@@ -62,8 +62,13 @@
 
 - Role : Team Member
 - Position: Front-end
-- Stack:
+- Stack: `Javascript` `React` `Redux` `styled-component` `Axios`
 - Contribution
+  - 식단작성
+    - 드래그앤드롭가능한 칸반보드형식의 식단표
+  - 게시글 상세 페이지 공통 컴포넌트
+  - 게시글 정보 표시 컴포넌트
+  - 댓글 컴포넌트
 
 </div>
 </details>
